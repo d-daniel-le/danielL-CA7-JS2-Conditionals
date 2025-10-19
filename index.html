@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="author" content="Daniel Le">
+    
+    <script>
+        // Welcome Prompt
+        let username = prompt('Welcome to Bear Hunter Ninja! Please enter your name to get started:');
+
+        // Greet the user through the alert
+        alert('Hi ' + username + ' Let\'s play!!');
+
+        // Prompt user choose charater
+        let userCharacter = prompt('Who are you: Bear, Ninja, or Hunter?');
+        console.log(username + ', You chose ' + userCharacter);
+
+        // Computer Choice
+        let compCharacter = 'Bear'
+
+       
+    </script>
+
+    <title>JavaScript Game: Bear Ninja Hunter</title>
+  </head>
+  <body>
+    <p id="user-results">Print out the user character that they chose</p>
+    <p id="computer-results">Print out the computer character that it chose</p>
+    <p id="results">Print out the results of the comparison</p>
+
+    <script>
+
+        //Print results to HTML page and console
+        document.getElementById('user-results').innerHTML = `${username}, You chose ${userCharacter}!`; 
+
+        document.getElementById('computer-results').innerHTML = `The computer chose ${compCharacter}!`;
+        console.log(`The computer chose ${compCharacter}!`);
+
+        // Determine results when user input 'Bear'
+        if (userCharacter.toLowerCase() === 'bear'){
+          switch (compCharacter.toLowerCase()){
+            case 'bear':
+              document.getElementById('results').innerHTML = 'You Tie!!';
+              console.log('You Tie!!');
+              break;
+            case 'ninja':
+              document.getElementById('results').innerHTML = 'You Win!!';
+              console.log('You Win!!')
+              break;
+            case 'hunter':
+              document.getElementById('results').innerHTML = 'Computer Wins!!';
+              console.log('Computer Wins!!')
+              break;
+            default:
+              document.getElementById('results').innerHTML = 'Invalid Character from Computer!!';
+              console.log('Invalid Character from Computer!!')
+              break;
+          }
+        }
+        // Determine results when user input 'Ninja'
+        else if (userCharacter.toLowerCase() === 'ninja'){
+          switch (compCharacter.toLowerCase()){
+            case 'bear':
+              document.getElementById('results').innerHTML = 'Computer Wins!!';
+              console.log('Computer Wins!!')
+              break;
+            case 'ninja':
+              document.getElementById('results').innerHTML = 'You Tie!!';
+              console.log('You Tie!!')
+              break;
+            case 'hunter':
+              document.getElementById('results').innerHTML = 'You Win!!';
+              console.log('You Win!!')
+              break;
+            default:
+            document.getElementById('results').innerHTML = 'Invalid Character from Computer!!';
+            console.log('Invalid Character from Computer!!')
+            break;
+          }
+        }
+
+        else if (userCharacter.toLowerCase() === 'hunter'){
+          switch (compCharacter.toLowerCase()){
+            case 'bear':
+              document.getElementById('results').innerHTML = 'You Win!!';
+              console.log('You Win!!')
+              break;
+            case 'ninja':
+              document.getElementById('results').innerHTML = 'Computer Wins!!';
+              console.log('Computer Wins!!')
+              break;
+            case 'hunter':
+              document.getElementById('results').innerHTML = 'You Tie!!';
+              console.log('You Tie!!')
+              break;
+            default:
+            document.getElementById('results').innerHTML = 'Invalid Character from Computer!!';
+            console.log('Invalid Character from Computer!!')
+            break;
+          }
+        }
+
+        // Determine results when user input 'Hunter'
+        else{
+          document.getElementById('results').innerHTML = 'Invalid Character Input. Too Bad!!';
+          console.log('Invalid Character Input. Too Bad!!')
+        }
+    </script>
+ </body>
+</html>
