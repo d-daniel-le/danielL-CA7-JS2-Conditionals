@@ -81,6 +81,7 @@
           }
         }
 
+        // Determine results when user input 'Hunter'
         else if (userCharacter.toLowerCase() === 'hunter'){
           switch (compCharacter.toLowerCase()){
             case 'bear':
@@ -102,7 +103,7 @@
           }
         }
 
-        // Determine results when user input 'Hunter'
+        // Let the user know that their input was invalid
         else{
           document.getElementById('results').innerHTML = 'Invalid Character Input. Too Bad!!';
           console.log('Invalid Character Input. Too Bad!!')
